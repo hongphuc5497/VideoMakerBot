@@ -129,8 +129,8 @@ don't worry! You can still try contributing even to the documentation!
 
 When making your PR, follow these guidelines:
 
-- Your branch has a base of _develop_, **not** _master_
-- You are merging your branch into the _develop_ branch
+- Your branch has a base of _master_
+- You are merging your branch into the _master_ branch
 - You link any issues that are resolved or fixed by your changes. (this is done by typing "Fixes #\<issue number\>") in your pull request
 - Where possible, you have used `git pull --rebase`, to avoid creating unnecessary merge commits
 - You have meaningful commits, and if possible, follow the commit style guide of `type: explanation`
