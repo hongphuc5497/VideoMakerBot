@@ -32,7 +32,7 @@ The only original thing being done is the editing and gathering of all materials
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.14+ (Docker recommended)
 - Playwright (this should install automatically in installation)
 - Docker and Docker Compose for the container workflow
 - FFmpeg (for video composition)
@@ -41,8 +41,8 @@ The only original thing being done is the editing and gathering of all materials
 
 1. Clone this repository:
     ```sh
-    git clone https://github.com/elebumm/RedditVideoMakerBot.git
-    cd RedditVideoMakerBot
+    git clone https://github.com/hongphuc5497/VideoMakerBot.git
+    cd VideoMakerBot
     ```
 
 2. Create and activate a virtual environment:
@@ -111,7 +111,7 @@ The repo root is bind-mounted into the container so `config.toml`, `results/`, `
 **EXPERIMENTAL!!!!**
 
    - On macOS and Linux (Debian, Arch, Fedora, CentOS, and based on those), you can run an installation script that will automatically install steps 1 to 3. (requires bash)
-   - `bash <(curl -sL https://raw.githubusercontent.com/elebumm/RedditVideoMakerBot/master/install.sh)`
+   - `bash <(curl -sL https://raw.githubusercontent.com/hongphuc5497/VideoMakerBot/master/install.sh)`
    - This can also be used to update the installation
 
 ---
