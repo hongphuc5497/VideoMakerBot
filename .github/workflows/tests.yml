@@ -1,0 +1,20 @@
+name: Tests
+on:
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      # torch, transformers and spacy are multi-GB and not needed by the test suite.
+      - name: Install dependencies
+        run: |
+          grep -vE '^(torch|transformers|spacy)==' requirements.txt > requirements-ci.txt
+          pip install -r requirements-ci.txt pytest
+      - name: Run pytest
+        run: python -m pytest -q
